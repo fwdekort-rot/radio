@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mijn Internetradio</title>
+
+<style>
+    body {
+        background: #202020;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 40px 15px;
+    }
+
+    .player {
+        background: #333;
+        padding: 25px;
+        border-radius: 15px;
+        max-width: 400px;
+        margin: auto;
+    }
+
+    audio {
+        width: 100%;
+        margin-top: 20px;
+    }
+
+    #status {
+        margin-top: 15px;
+        color: #aaa;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="player">
+
+    <h2>📻 Mijn Internetradio</h2>
+
+    <audio id="radio" controls></audio>
+
+    <div id="status">Stream laden...</div>
+
+</div>
+
+<script>const audio = document.getElementById("radio");
+const status = document.getElementById("status");
+
+audio.src = "https://moonbug-rokuus.amagi.tv/playlist.m3u8";
+
+audio.load();
+
+status.textContent = "Radio gereed. Klik op Play.";
+
+
+
+
+// Start bij openen pagina
+//loadPLS();
+
+</script>
+
+</body>
+</html>
